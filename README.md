@@ -27,3 +27,11 @@
 1、数据库连接持的实现是通过继承来实现的，比如IModelDAO继承自BaseDAO。但是这个连接池是一种工具，跟使用它的类之间的关系应该是has a而不是is a。
 2、代码风格不统一，比如这个项目是使用nlohmann封装数据传输给前端的，但是有的人选择在service层完成封装，有的人选择在controller层完成封装。但是因为每个开发人员都有不同的风格，我的管理又是弱管理，没法保证风格的统一。
 3、存在着一些垃圾代码，同事将代码标记为废弃但是并没有删除，导致后续的维护不是很方便。
+
+下面是项目的效果截图：
+<img width="1392" height="883" alt="0a88564c0aabdea0ed1cd051ee936082(2)" src="https://github.com/user-attachments/assets/4540f86f-8a96-4164-9d1c-b379b6999d7f" />
+<img width="1404" height="874" alt="1d44a92bc42a1ac6c4b612d17dc2b046(2)" src="https://github.com/user-attachments/assets/e814d8e7-776a-4b2c-87c9-c0f76fb65d2e" />
+<img width="1391" height="869" alt="5fcbc159813c3dc79e31b85318100fec(1)" src="https://github.com/user-attachments/assets/77eef146-de0e-41cb-97fb-ca064a243667" />
+<img width="1381" height="861" alt="6453ef92f6f28c0b0f6f6d6e0ba0de9d(1)" src="https://github.com/user-attachments/assets/919c94d3-6ab5-4244-b451-1fc5de22893b" />
+<img width="1408" height="882" alt="f84a31dff05d0ca5925c2951b28a0db4(1)" src="https://github.com/user-attachments/assets/3443cbdc-9666-4712-bb28-54458c82380b" />
+<img width="1378" height="884" alt="fdff43fbcae1caacdefce8eaec9ce869(1)" src="https://github.com/user-attachments/assets/2ecd58d2-7205-4454-8057-c3a1790b5974" />
